@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Studio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #667eea;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .gallery-item {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item h3 {
+            color: #667eea;
+            margin: 10px 0;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Digital Studio</h1>
+        <p>Creative Design & Development Solutions</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section id="home">
+            <h2>Welcome</h2>
+            <p>Welcome to our digital studio. We create beautiful, modern websites and digital experiences that help your business stand out online.</p>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <h3>Web Design</h3>
+                    <p>Beautiful and responsive website designs tailored to your brand.</p>
+                </div>
+                <div class="gallery-item">
+                    <h3>Web Development</h3>
+                    <p>Robust and scalable web applications built with modern technologies.</p>
+                </div>
+                <div class="gallery-item">
+                    <h3>UX/UI Design</h3>
+                    <p>User-centered design solutions that enhance user experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <h3>Project One</h3>
+                    <p>A modern e-commerce platform for online retail.</p>
+                </div>
+                <div class="gallery-item">
+                    <h3>Project Two</h3>
+                    <p>Creative agency website with interactive elements.</p>
+                </div>
+                <div class="gallery-item">
+                    <h3>Project Three</h3>
+                    <p>Mobile-first application for service management.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Ready to start your next project? Contact us today!</p>
+            <p>Email: <strong>hello@digitalstudio.com</strong></p>
+            <p>Phone: <strong>+1 (555) 123-4567</strong></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Digital Studio. All rights reserved.</p>
+        <p>Designed with passion | Built with code</p>
+    </footer>
+</body>
+</html>
